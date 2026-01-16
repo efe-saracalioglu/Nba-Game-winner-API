@@ -1,0 +1,15 @@
+venv/
+.env
+
+__pycache__/
+*.pyc
+
+# data/*.csv
+# data/*.zip
+
+# models/*.pkl
+
+logs/*.csv
+
+.vscode/
+.idea/
